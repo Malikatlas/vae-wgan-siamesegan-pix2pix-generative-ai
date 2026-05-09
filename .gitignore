@@ -179,3 +179,36 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Assignment 2 datasets
+Signature Verification Dataset/
+signature-verification-dataset/
+CIFAR-10/
+cifar-10-batches-py/
+Person Face Sketches/
+person-face-sketches/
+data/
+datasets/
+
+# Model checkpoints / trained weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.keras
+
+# Generated outputs
+outputs/
+checkpoints/
+runs/
+wandb/
+logs/
+*.log
+
+# Notebook/cache/temp
+.ipynb_checkpoints/
+.cache/
+tmp/
+temp/
